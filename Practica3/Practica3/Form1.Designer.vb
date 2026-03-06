@@ -51,6 +51,7 @@ Partial Class Form1
         Me.materia7 = New System.Windows.Forms.TextBox()
         Me.Label14 = New System.Windows.Forms.Label()
         Me.materia13 = New System.Windows.Forms.TextBox()
+        Me.mensaje = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Label1
@@ -146,7 +147,7 @@ Partial Class Form1
         '
         Me.resultado.AutoSize = True
         Me.resultado.Font = New System.Drawing.Font("Microsoft Sans Serif", 40.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.resultado.Location = New System.Drawing.Point(521, 22)
+        Me.resultado.Location = New System.Drawing.Point(459, 98)
         Me.resultado.Name = "resultado"
         Me.resultado.Size = New System.Drawing.Size(58, 63)
         Me.resultado.TabIndex = 11
@@ -154,7 +155,7 @@ Partial Class Form1
         '
         'calcular
         '
-        Me.calcular.Location = New System.Drawing.Point(514, 167)
+        Me.calcular.Location = New System.Drawing.Point(430, 208)
         Me.calcular.Name = "calcular"
         Me.calcular.Size = New System.Drawing.Size(97, 51)
         Me.calcular.TabIndex = 12
@@ -289,11 +290,23 @@ Partial Class Form1
         Me.materia13.Size = New System.Drawing.Size(100, 20)
         Me.materia13.TabIndex = 28
         '
+        'mensaje
+        '
+        Me.mensaje.BackColor = System.Drawing.Color.Black
+        Me.mensaje.Font = New System.Drawing.Font("Microsoft Sans Serif", 20.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.mensaje.ForeColor = System.Drawing.SystemColors.Control
+        Me.mensaje.Location = New System.Drawing.Point(413, 406)
+        Me.mensaje.Name = "mensaje"
+        Me.mensaje.Size = New System.Drawing.Size(150, 78)
+        Me.mensaje.TabIndex = 29
+        Me.mensaje.Text = "Esperando datos"
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(679, 622)
+        Me.ClientSize = New System.Drawing.Size(574, 617)
+        Me.Controls.Add(Me.mensaje)
         Me.Controls.Add(Me.materia13)
         Me.Controls.Add(Me.Label14)
         Me.Controls.Add(Me.materia7)
@@ -359,4 +372,5 @@ Partial Class Form1
     Friend WithEvents materia7 As TextBox
     Friend WithEvents Label14 As Label
     Friend WithEvents materia13 As TextBox
+    Friend WithEvents mensaje As Label
 End Class

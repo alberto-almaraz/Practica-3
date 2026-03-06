@@ -4,6 +4,7 @@
         Dim mat1, mat2, mat3, mat4, mat5, mat6, mat7, mat8, mat9, mat10, mat11, mat12, mat13 As Double
         Dim promedio As Double
 
+
         mat1 = Val(materia1.Text)
         mat2 = Val(materia2.Text)
         mat3 = Val(materia3.Text)
@@ -20,10 +21,34 @@
 
         promedio = (mat1 + mat2 + mat3 + mat4 + mat5 + mat6 + mat7 + mat8 + mat9 + mat10 + mat11 + mat12 + mat13) / 13
 
-        resultado.Text = promedio.ToString()
+        Dim redondeo As Double = Math.Round(promedio, 1)
+
+
+
+        resultado.Text = redondeo.ToString()
+
+        If redondeo = 10 Then
+            mensaje.BackColor = Color.Lime
+            mensaje.Text = "¡Excelente!"
+
+        ElseIf promedio >= 6 Then
+            mensaje.BackColor = Color.Green
+            mensaje.Text = "¡Aprobado!"
+        Else
+            mensaje.BackColor = Color.Red
+            mensaje.Text = "Reprobado"
+        End If
     End Sub
 
     Private Sub materia1_TextChanged(sender As Object, e As EventArgs) Handles materia1.TextChanged
+
+    End Sub
+
+    Private Sub Label10_Click(sender As Object, e As EventArgs) Handles Label10.Click
+
+    End Sub
+
+    Private Sub Label7_Click(sender As Object, e As EventArgs) Handles mensaje.Click
 
     End Sub
 End Class
